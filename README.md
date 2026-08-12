@@ -29,10 +29,10 @@ python app.py
 
 ## 👥 Contributors
 
-* **Nawin V** — Project Lead / Developer
+* **Nawin V** — Developer
   [GitHub](https://github.com/Nawin-V)
 
-* **Harini Prabhakaran** — Collaborator
+* **Harini Prabhakaran** — Developer
   [GitHub](https://github.com/darktrace-xcy)
 
 ## 📜 License

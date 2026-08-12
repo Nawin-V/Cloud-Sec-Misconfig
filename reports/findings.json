@@ -1,0 +1,18 @@
+{
+    "subscription_id": "ba8460e9-ec89-4348-9c69-a687e41b6867",
+    "scan_time": "2026-07-01T10:49:26",
+    "score": 50,
+    "risk_level": "MEDIUM",
+    "findings": [
+        {
+            "Resource": "Storage",
+            "Issue": "Public Blob Access Enabled (cloudsecstorage01)",
+            "Severity": "HIGH"
+        },
+        {
+            "Resource": "Firewall",
+            "Issue": "RDP Port 3389 Open To Internet",
+            "Severity": "CRITICAL"
+        }
+    ]
+}
